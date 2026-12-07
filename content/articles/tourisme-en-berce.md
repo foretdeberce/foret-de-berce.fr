@@ -202,6 +202,9 @@ devoir suffire à ce sujet.*
 
 {{<figure src="/images/articles/hermitiere.jpg" title="Arrivée aux sources">}}
 
+
+[Bercé, une forêt festive](/articles/pdf/2026bercefestif2.pdf)
+
   
 ### 4 Septembre 1929
   
