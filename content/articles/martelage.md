@@ -38,7 +38,7 @@ Martelages et griffages sont deux opérations ou le forestier peut librement
      La falsification de l’empreinte du marteau est
      punissable de la même peine que la contrefaçon de monnaie. 
 
-{{<figure src="/images/articles/clocher.jpg" title="Rendez-vous avant le départ en opération">}}
+{{<figure src="/images/articles/clocher1895.jpg" title="Rendez-vous au Clocher, d'après photo 1895 de Roulleau de la Roussière">}}
 
 **Par le passé**
   
