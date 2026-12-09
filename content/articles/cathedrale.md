@@ -243,6 +243,8 @@ qui prend racine dans un beau bois issu de la forêt."*
 
 Découvrez le grand projet !
 
+https://pascal-corbin72.overblog.com/2026/12/de-berce-a-notre-dame-de-paris-un-projet-de-circuit-pedagogique-prend-forme.html
+
 ## Autres articles concernant les productions forestières: ## 
 
 [Indigents]({{<ref "articles/indigents.md">}})
