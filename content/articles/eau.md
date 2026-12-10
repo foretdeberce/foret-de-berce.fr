@@ -201,6 +201,8 @@ comme celui qui s’est produit parcelle 199 (futur autre vieux puits en formati
 
 {{<figure src="/images/articles/effondrementkarstique.jpg" title="L’effondrement karstique de la parcelle 199">}}
 
+{{<figure src="/images/articles/reseaukarstique1.jpg" title="Dessin de l’effondrement karstique vu en coupe">}}
+
 
 ### Les rus 
 
