@@ -137,7 +137,7 @@ passées par nos anciens, après guerre, dans les :
 On retiendra pour exemple deux établissements : 
 
 **La Butte** (sur Pruillé l’Éguillé) 
-et **La Jambe en l’air** (sur les Ventes à St.Vincent)
+et **La Jambe en l’air** (aux Vieux fours, sur les Ventes à St.Vincent)
 
 Ces anciens cafés-épiceries de hameaux 
 possédaient une double importance :
