@@ -293,6 +293,8 @@ C’est en 2000 qu’un effondrement karstique de 4 m s’est produit
   
 {{<figure src="/images/articles/effondrementkarstique.jpg" title="L’effondrement karstique de la parcelle 199">}}  
 
+{{<figure src="/images/articles/reseaukarstique1.jpg" title="Dessin de l’effondrement karstique vu en coupe">}}
+
 Les hauteurs maximales seront enregistrées durant l’hiver 2000-2001,
   avec des cotes d’alerte partout.
   À l’Hermitière tous les ponts sauteront,
