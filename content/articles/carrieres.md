@@ -329,7 +329,7 @@ Le garde  Pigault note : *Vu des ouvriers  au comblement des trous,
   chemin des carrières des Hutteries, Proust et Chantoiseau au ragréage
   des ornières près de la carrière.*
   
-{{<figure src="/images/articles/productionhutteries2.jpg"  title="La production des Hutteries de 1927 à 1950">}}
+{{<figure src="/images/articles/produdioncarrierehutteries2.jpg"  title="La production des Hutteries de 1927 à 1950">}}
 
 ### Le matériel :
   
