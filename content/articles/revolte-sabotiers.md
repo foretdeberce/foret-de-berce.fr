@@ -170,7 +170,7 @@ Dès lors, les troubles se déclenchent:
  Qui sont donc ces brigands armés qui se portèrent au marché le mercredi
  21 mars 1792 ……..pour le piller ? 
 
-{{<figure src="/images/articles/ouvrier4.jpg" title="D’honnêtes travailleurs">}}
+{{<figure src="/images/articles/9brigands.jpg" title="D’honnêtes travailleurs">}}
                                                                                                                          
 Voici le signalement des 9 hommes qui ont été arrêtés, conduits au Château-du-Loir, 
   incarcérés et interrogés du 24 au 26 mars et ce,…. sans avocats…
