@@ -330,7 +330,7 @@ surtout lorsqu'il est à l'étage dominant.
 Le changement climatique le touche au plus profond au plus profond de son "être"
 lui qui a une écorce si fine et un enracinement si superficiel.
 
-{{<figure src="/images/articles/pluviometrie2.jpg" title="Pluviométrie du flanc Est de Bercé">}}
+{{<figure src="/images/articles/pluviometrie3.jpg" title="Pluviométrie du flanc Est de Bercé">}}
 
   
 ### La sécheresse :
