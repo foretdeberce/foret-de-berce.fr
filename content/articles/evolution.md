@@ -9,7 +9,7 @@ tags: ["Tourisme","Lieux","Paysage","Hommes"]
 
 ## A propos 
 
-[A propos de son histoire](/articles/pdf/aproposdesonhistoire.pdf) 
+[Aujourd'hui remontons le temps](/articles/pdf/histoiredeberce2026b.pdf) 
 
 ### La fête des forêts
 
@@ -28,9 +28,6 @@ parfois quelques manquements, très vite rattrapés par
 les forestiers et leurs successeurs. 
 
 L’homme n’est pas sans défauts et la foresterie est une science complexe.
-
-
-[Aujourd'hui remontons le temps](/articles/pdf/histoiredeberce2026.pdf) 
 
 France-Bois-Forêt nous présente un extrait de l’émission
 « Notre Forêt Demain du 30 octobre 2023 **(21’26)**
