@@ -48,6 +48,9 @@ Un véritable **RER** existe à Bercé:
 
 Mais ici se termine la comparaison avec notre capitale !
 
+
+{{<figure src="/images/articles/voeuxberce.jpg"  title="Belle année 2027 à tous">}}
+
 ### En ce moment à Carnuta
     
 🌳 Dans le cadre de la Forêt d'Exception, 
@@ -76,8 +79,6 @@ par le biais d'une exposition temporaire.
       et de convivialité !
 
     
-
-{{<figure src="/images/articles/affiche1.jpg"  title="L'expo du moment">}}
 
 Cette exposition mise en forme par Simon Altermatt, 
 étudiant en Master 2 
