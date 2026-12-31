@@ -9,7 +9,7 @@ tags: ["Tourisme","Lieux","Paysage","Hommes"]
 
 ## A propos 
 
-[Aujourd'hui remontons le temps](/articles/pdf/histoiredeberce2026b.pdf) 
+[Aujourd'hui remontons le temps](/articles/pdf/histoiredeberce2026c.pdf) 
 
 ### La fête des forêts
 
